@@ -4,3 +4,8 @@ strict = true
 
 [automation]
 security_remediation = true
+
+[audit]
+ignore-advisories = [
+  { id = "RUSTSEC-2026-0441", reason = "RustSec classifies pin-utils as unmaintained, without a security category or fixed release. Retain the current dependency pending a migration review.", expires = "2027-01-05" },
+]
